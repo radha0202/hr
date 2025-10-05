@@ -1,6 +1,6 @@
-package com.hrapplication.assi1.repository;
+package com.example.hr.repository;
 
-import com.hrapplication.assi1.model.Employee;
+import com.example.hr.model.Employee;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
